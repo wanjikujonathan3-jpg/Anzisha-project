@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "812636075339",
+    "project_id": "anzisha-2",
+    "storage_bucket": "anzisha-2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812636075339:android:30732db9fc4c03857da4ce",
+        "android_client_info": {
+          "package_name": "com.jonathan.anzisha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAmJIgAoODTrUXKgp57tmhMpYF4BDXvuE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
